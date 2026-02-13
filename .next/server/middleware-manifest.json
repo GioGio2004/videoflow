@@ -1,0 +1,36 @@
+{
+  "version": 3,
+  "middleware": {},
+  "functions": {
+    "/watch/[id]/page": {
+      "files": [
+        "server/server-reference-manifest.js",
+        "server/app/watch/[id]/page_client-reference-manifest.js",
+        "server/middleware-build-manifest.js",
+        "server/middleware-react-loadable-manifest.js",
+        "server/next-font-manifest.js",
+        "server/interception-route-rewrite-manifest.js",
+        "server/edge-runtime-webpack.js",
+        "server/app/watch/[id]/page.js"
+      ],
+      "name": "app/watch/[id]/page",
+      "page": "/watch/[id]/page",
+      "matchers": [
+        {
+          "regexp": "^/watch/(?<id>[^/]+?)$",
+          "originalSource": "/watch/[id]"
+        }
+      ],
+      "wasm": [],
+      "assets": [],
+      "env": {
+        "__NEXT_BUILD_ID": "development",
+        "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "PkXwEnP7UTE7O3Un0Yaw2OdATPXfW4zhpQ8YWRIgRKA=",
+        "__NEXT_PREVIEW_MODE_ID": "a3f0d1799b2b3f99cd1aa784b1de00e2",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "d0adbec9ad313a1cf3d7941ee2affaf681c5012fc1d333b4bbd59d7723a3b5ef",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "179e4b7783028ac022cb9afe702a73b4965ebae94771454c186b20d502a81f1a"
+      }
+    }
+  },
+  "sortedMiddleware": []
+}
